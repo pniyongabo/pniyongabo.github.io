@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <title>Vertical Scaling vs Horizontal Scaling | Patrick Niyongabo</title>
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="generator" content="Hugo 0.140.2">
+<meta name="generator" content="Hugo 0.143.1">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="keywords" content="databases, scaling, distributed systems, vertical scaling, horizontal scaling">
 <meta name="description" content="How to scale distributed systems">
@@ -108,12 +108,10 @@ document.addEventListener("DOMContentLoaded", function() { renderMathInElement(d
 <p>I am writing this post because I think I have finally found excellent definitions that explain the difference between <code>vertical scaling</code> and <code>horizontal scaling</code>. Out of all places, I found these eye-opening definitions on the <a href="https://docs.mongodb.com/manual/sharding/" target="_blank">MongoDB manual page on “Sharding”</a>!</p>
 <p>Below is how they define &lsquo;vertical scaling&rsquo;:</p>
 <blockquote>
-<p><code>Vertical Scaling</code> involves increasing the capacity of a single server, such as using a more powerful CPU, adding more RAM, or increasing the amount of storage space.</p>
-</blockquote>
+<p><code>Vertical Scaling</code> involves increasing the capacity of a single server, such as using a more powerful CPU, adding more RAM, or increasing the amount of storage space.</p></blockquote>
 <p>And this is their definition of &lsquo;horizontal scaling&rsquo;:</p>
 <blockquote>
-<p><code>Horizontal Scaling</code> involves dividing the system dataset and load over multiple servers, adding additional servers to increase capacity as required.</p>
-</blockquote>
+<p><code>Horizontal Scaling</code> involves dividing the system dataset and load over multiple servers, adding additional servers to increase capacity as required.</p></blockquote>
 <p>Based on these definitions above, you can see why modern distributed systems (cloud databases and other high-traffic systems) have embraced horizontal scaling. With vertical scaling, there is a limit to how much CPU/memory/storage can be added to a DB/compute instance. This ceiling can become a significant bottleneck as systems grow.</p>
 <p>With horizontal scaling, systems can be built using commodity hardware; you don&rsquo;t have to use the latest-gen infrastructure, instead you can chain multiple cheap server racks together. The added advantage of using this approach is that horizontal scaling improves the overall health of the system by providing fault tolerance when instances crash or network issues occur.</p>
 <p>With all that said, horizontal scaling has its disadvantages, the main one being that you will need to implement an efficient (sometimes complex) mechanism for up/down scaling and other related processes (creating and maintaining replicas for example).</p>

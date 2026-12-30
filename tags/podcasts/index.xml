@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Podcasts on Patrick Niyongabo</title>
+		<link>https://patrickniyongabo.com/tags/podcasts/</link>
+		<description>Recent content in Podcasts on patrickniyongabo.com</description>
+		<generator>Hugo -- gohugo.io</generator>
+		<language>en-us</language>
+		<copyright>Patrick Niyongabo © 2025 | Made Using Vitae Theme for Hugo</copyright>
+		<lastBuildDate>Wed, 30 Dec 2026 12:27:12 -0800</lastBuildDate>
+		<atom:link href="https://patrickniyongabo.com/tags/podcasts/index.xml" rel="self" type="application/rss+xml" />
+		<item>
+			<title>2026 - Wrapped</title>
+			<link>https://patrickniyongabo.com/posts/wrapped-2026/</link>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
+			<guid>https://patrickniyongabo.com/posts/wrapped-2026/</guid>
+			<description>
+			A Year of Second Looks
+			</description>
+		</item>
+	</channel>
+</rss>

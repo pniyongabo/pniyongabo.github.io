@@ -7,8 +7,17 @@
 		<generator>Hugo -- gohugo.io</generator>
 		<language>en-us</language>
 		<copyright>Patrick Niyongabo © 2025 | Made Using Vitae Theme for Hugo</copyright>
-		<lastBuildDate>Mon, 05 Jan 2026 17:01:49 -0700</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 12:27:12 -0800</lastBuildDate>
 		<atom:link href="https://patrickniyongabo.com/tags/wrapped/index.xml" rel="self" type="application/rss+xml" />
+		<item>
+			<title>2026 - Wrapped</title>
+			<link>https://patrickniyongabo.com/posts/wrapped-2026/</link>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
+			<guid>https://patrickniyongabo.com/posts/wrapped-2026/</guid>
+			<description>
+			A Year of Second Looks
+			</description>
+		</item>
 		<item>
 			<title>2025 - Wrapped</title>
 			<link>https://patrickniyongabo.com/posts/wrapped-2025/</link>

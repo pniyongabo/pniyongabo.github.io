@@ -7,13 +7,22 @@
 		<generator>Hugo -- gohugo.io</generator>
 		<language>en-us</language>
 		<copyright>Patrick Niyongabo © 2025 | Made Using Vitae Theme for Hugo</copyright>
-		<lastBuildDate>Mon, 05 Jan 2026 17:01:49 -0700</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 12:27:12 -0800</lastBuildDate>
 		<atom:link href="https://patrickniyongabo.com/tags/index.xml" rel="self" type="application/rss+xml" />
 		<item>
-			<title>2025</title>
-			<link>https://patrickniyongabo.com/tags/2025/</link>
-			<pubDate>Mon, 05 Jan 2026 17:01:49 -0700</pubDate>
-			<guid>https://patrickniyongabo.com/tags/2025/</guid>
+			<title>2026</title>
+			<link>https://patrickniyongabo.com/tags/2026/</link>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
+			<guid>https://patrickniyongabo.com/tags/2026/</guid>
+			<description>
+			
+			</description>
+		</item>
+		<item>
+			<title>Podcasts</title>
+			<link>https://patrickniyongabo.com/tags/podcasts/</link>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
+			<guid>https://patrickniyongabo.com/tags/podcasts/</guid>
 			<description>
 			
 			</description>
@@ -21,7 +30,7 @@
 		<item>
 			<title>Pop Culture</title>
 			<link>https://patrickniyongabo.com/tags/pop-culture/</link>
-			<pubDate>Mon, 05 Jan 2026 17:01:49 -0700</pubDate>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
 			<guid>https://patrickniyongabo.com/tags/pop-culture/</guid>
 			<description>
 			
@@ -30,7 +39,7 @@
 		<item>
 			<title>Reading</title>
 			<link>https://patrickniyongabo.com/tags/reading/</link>
-			<pubDate>Mon, 05 Jan 2026 17:01:49 -0700</pubDate>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
 			<guid>https://patrickniyongabo.com/tags/reading/</guid>
 			<description>
 			
@@ -39,8 +48,17 @@
 		<item>
 			<title>Wrapped</title>
 			<link>https://patrickniyongabo.com/tags/wrapped/</link>
-			<pubDate>Mon, 05 Jan 2026 17:01:49 -0700</pubDate>
+			<pubDate>Wed, 30 Dec 2026 12:27:12 -0800</pubDate>
 			<guid>https://patrickniyongabo.com/tags/wrapped/</guid>
+			<description>
+			
+			</description>
+		</item>
+		<item>
+			<title>2025</title>
+			<link>https://patrickniyongabo.com/tags/2025/</link>
+			<pubDate>Mon, 05 Jan 2026 17:01:49 -0700</pubDate>
+			<guid>https://patrickniyongabo.com/tags/2025/</guid>
 			<description>
 			
 			</description>
